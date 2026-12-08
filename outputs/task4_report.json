@@ -1,0 +1,12 @@
+{
+    "classification_method": "Local rule-based baseline, not live LLM evaluation",
+    "accuracy": {
+        "v1": 73.33333333333333,
+        "v2": 73.33333333333333,
+        "v3": 73.33333333333333
+    },
+    "resume_valid_outputs": 5,
+    "resume_invalid_outputs": 0,
+    "chain_of_thought_test": "Arithmetic answers shown for comparison; no LLM reasoning call performed",
+    "creative_test": "Static demonstration; no LLM sampling performed"
+}

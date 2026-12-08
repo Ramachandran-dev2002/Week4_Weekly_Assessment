@@ -1,0 +1,1 @@
+Classify the customer ticket into Billing, Technical, or Account and assign High, Medium, or Low priority.

@@ -1,0 +1,16 @@
+ticket,expected_category,predicted_category,expected_priority,predicted_priority
+I was charged twice for my subscription,Billing,Billing,High,High
+Please refund my last payment,Billing,Billing,Medium,Medium
+My invoice has the wrong amount,Billing,Billing,High,Low
+How can I update my payment method?,Billing,Billing,Low,Low
+My card payment was declined,Billing,Billing,High,High
+The application crashes when I log in,Technical,Technical,High,High
+The website is loading very slowly,Technical,Technical,Medium,Medium
+I cannot upload my document,Technical,Technical,Medium,Low
+The mobile app keeps freezing,Technical,Technical,High,Low
+I receive an error when exporting files,Technical,Technical,Medium,High
+I forgot my password,Account,Account,Medium,Medium
+Please change my registered email address,Account,Account,Low,Low
+My account has been locked,Account,Account,High,High
+I want to delete my account,Account,Account,Medium,Medium
+I cannot access my profile,Account,Account,High,High

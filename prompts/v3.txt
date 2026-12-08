@@ -1,0 +1,1 @@
+Classify the ticket using these examples. 'I need a refund' = Billing, Medium. 'The app crashes' = Technical, High. 'I forgot my password' = Account, Medium. Return JSON with category and priority.

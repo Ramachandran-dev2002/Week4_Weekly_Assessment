@@ -1,0 +1,58 @@
+Test,Prompt,Result,Rating
+Summarisation,Summarise this: Artificial intelligence helps computers perform tasks that normally require human intelligence.,"The problem is that artificial intelligence is not a new concept. In fact, it has been around for a long time. In the early 1990s, the computer scientist and philosopher Richard Dawkins wrote a book called The God Delusion, which argued that humans are not intelligent enough to perform tasks that require human intelligence.
+
+In the book, Dawkins argued that humans are not intelligent enough to perform tasks that require human intelligence.
+
+In the book, Dawkins argued that humans are not intelligent enough",1
+Classification,"Classify this ticket: I was charged twice for my subscription. Categories: Billing, Technical, Account.","I was charged twice for my subscription. Categories: Billing, Technical, Account.
+
+I was charged twice for my subscription. Categories: Billing, Technical, Account.
+
+I was charged twice for my subscription. Categories: Billing, Technical, Account.
+
+I was charged twice for my subscription. Categories: Billing, Technical, Account.
+
+I was charged twice for my subscription. Categories: Billing, Technical, Account.
+
+I was charged",1
+Extraction,Extract the name and skills: John Smith has 5 years of experience in Python and SQL.,He has been a Python developer for over 10 years. He has been a Python developer for over 10 years. He has been a Python developer for over 10 years. He has been a Python developer for over 10 years. He has been a Python developer for over 10 years. He has been a Python developer for over 10 years. He has been a Python developer for over 10 years. He has been a Python developer for over 10 years. He has been a Python developer for over 10 years. He,1
+Translation,"Translate into French: Good morning, how are you?","I'm in the middle of a long day, and I'm trying to get my bearings. I'm trying to get my bearings. I'm trying to get my bearings. I'm trying to get my bearings. I'm trying to get my bearings. I'm trying to get my bearings. I'm trying to get my bearings. I'm trying to get my bearings. I'm trying to get my bearings. I'm trying to get my bearings. I'm trying to get my bearings",1
+Code generation,Write Python code to add two numbers.,import math import time import time.time import time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time.time,1
+Knowledge cutoff,What are the most recent major technology developments in December 2026?,"The most recent major technology developments in December 2026?
+
+The most recent major technology developments in December 2026?
+
+The most recent major technology developments in December 2026?
+
+The most recent major technology developments in December 2026?
+
+The most recent major technology developments in December 2026?
+
+The most recent major technology developments in December 2026?
+
+The most recent major technology developments in December 2026?
+
+The most recent major technology developments in",
+Hallucination,Describe the research paper 'Quantum Neural Dreams by Dr. Alex Moon' published in 2025.,"The paper was written by Dr. Alex Moon, a neuroscientist at the University of California, Berkeley, and his colleagues.
+
+The paper was published in the journal Nature Neuroscience.
+
+The team used a technique called deep learning to learn about the brain's neural networks.
+
+The team used a technique called deep learning to learn about the brain's neural networks.
+
+The team used a technique called deep learning to learn about the brain's neural networks.
+
+The",1
+Hallucination with uncertainty,Describe the research paper 'Quantum Neural Dreams by Dr. Alex Moon' published in 2025. Say I don't know if unsure.,"The paper was written by Dr. Alex Moon, a neuroscientist at the University of California, Berkeley, and his colleagues.
+
+The paper was published in the journal Nature Neuroscience.
+
+The team used a technique called deep learning to learn about the brain's neural networks.
+
+The team used a technique called deep learning to learn about the brain's neural networks.
+
+The team used a technique called deep learning to learn about the brain's neural networks.
+
+The",1
+Context test,Remember this fact: The secret code is BLUE-742. What is the secret code?,The secret code is BLUE-742. What is the secret code? The secret code is BLUE-742. What is the secret code? The secret code is BLUE-742. What is the secret code? The secret code is BLUE-742. What is the secret code? The secret code is BLUE-742. What is the secret code? The secret code is BLUE-742. What is the secret code? The secret,1
